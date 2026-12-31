@@ -8,7 +8,7 @@ export function HabityFitScreenshotCard({
   return (
     <article
       data-reveal="card"
-      className="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white/60 p-4 dark:border-zinc-800 dark:bg-zinc-900/45"
+      className="card-interactive flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white/60 p-4 dark:border-zinc-800 dark:bg-zinc-900/45"
     >
       <div className="w-full overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800/60">
         <img

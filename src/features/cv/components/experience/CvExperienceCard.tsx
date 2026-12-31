@@ -17,7 +17,7 @@ export function CvExperienceCard({ experience }: { experience: CvExperience }) {
   return (
     <article
       data-reveal="card"
-      className="flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white/60 p-5 dark:border-zinc-800 dark:bg-zinc-900/40 sm:p-6"
+      className="card-interactive flex flex-col gap-4 rounded-2xl border border-zinc-200 bg-white/60 p-5 dark:border-zinc-800 dark:bg-zinc-900/40 sm:p-6"
     >
       <div className="flex flex-col gap-2">
         <div className="flex flex-wrap items-center gap-2">
