@@ -8,3 +8,4 @@ export { FlowArrow } from "./FlowArrow";
 export { LoadingState } from "./LoadingState";
 export { PasswordField } from "./PasswordField";
 export type { ButtonVariant } from "./button.styles";
+export { ScrollReveal } from "./ScrollReveal";

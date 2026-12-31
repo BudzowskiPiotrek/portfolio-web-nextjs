@@ -32,6 +32,7 @@ export function CvView() {
             >
               <h2
                 id="cv-experience-title"
+                data-reveal="text"
                 className="text-heading text-balance text-zinc-900 dark:text-zinc-50"
               >
                 Experiencia

@@ -10,6 +10,7 @@ export function HabityFitMaintenanceTimeline({
       {timeline.map((item, index) => (
         <li
           key={item.id}
+          data-reveal="card"
           className="relative flex flex-col gap-2 rounded-2xl border border-zinc-200 bg-white/60 p-5 pl-12 dark:border-zinc-800 dark:bg-zinc-900/45"
         >
           <span

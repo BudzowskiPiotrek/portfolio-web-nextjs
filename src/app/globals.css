@@ -70,3 +70,32 @@
     @apply bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-50;
   }
 }
+
+/*
+ * Scroll reveal
+ * ---------------------------------------------------------------------------
+ * One-shot entrance movement. ScrollReveal adds `.is-visible` the first time
+ * an element enters the viewport and stops observing it, so the element
+ * settles in place and never reverses when scrolling back up.
+ */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    opacity: 0;
+    transition:
+      opacity 1850ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 1850ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [data-reveal="card"] {
+    transform: translateX(1.5rem) scale(0.98);
+  }
+
+  [data-reveal="text"] {
+    transform: translateX(1rem);
+  }
+
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}

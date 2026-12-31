@@ -13,6 +13,7 @@ export function HabityFitMaintenanceStepCard({
 
   return (
     <article
+      data-reveal="card"
       className={`flex min-w-0 flex-1 flex-col gap-3 rounded-2xl bg-white/60 p-5 dark:bg-zinc-900/45 ${borderClass}`}
     >
       <div className="flex items-center gap-2">

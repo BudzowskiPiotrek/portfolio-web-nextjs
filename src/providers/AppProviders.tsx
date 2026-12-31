@@ -2,12 +2,16 @@
 
 import { AuthProvider } from "@/features/auth";
 import { ThemeProvider } from "@/shared/theme/context/ThemeContext";
+import { ScrollReveal } from "@/shared/components/ScrollReveal";
 import { ReactNode } from "react";
 
 export function AppProviders({ children }: { children: ReactNode }) {
   return (
     <ThemeProvider>
-      <AuthProvider>{children}</AuthProvider>
+      <AuthProvider>
+        <ScrollReveal />
+        {children}
+      </AuthProvider>
     </ThemeProvider>
   );
 }
