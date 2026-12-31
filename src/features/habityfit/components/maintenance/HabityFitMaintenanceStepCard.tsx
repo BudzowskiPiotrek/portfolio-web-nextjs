@@ -18,16 +18,16 @@ export function HabityFitMaintenanceStepCard({
       <div className="flex items-center gap-2">
         <span
           aria-hidden="true"
-          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-xs font-semibold text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300"
+          className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-chip text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300"
         >
           {index + 1}
         </span>
-        <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-50">
+        <h3 className="text-title text-balance text-zinc-900 dark:text-zinc-50">
           {step.title}
         </h3>
       </div>
 
-      <p className="hyphens-auto text-xs leading-5 text-zinc-600 dark:text-zinc-400">
+      <p className="hyphens-auto text-pretty text-body text-zinc-600 dark:text-zinc-400">
         {step.description}
       </p>
     </article>

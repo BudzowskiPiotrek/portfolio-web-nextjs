@@ -24,10 +24,10 @@ export function HabityFitMaintenanceTimeline({
             />
           )}
 
-          <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-zinc-500 dark:text-zinc-400">
+          <h3 className="text-eyebrow uppercase text-zinc-500 dark:text-zinc-400">
             {item.period}
           </h3>
-          <p className="text-base font-medium leading-6 text-zinc-900 dark:text-zinc-50">
+          <p className="text-pretty text-lead font-medium text-zinc-900 dark:text-zinc-50">
             {item.description}
           </p>
         </li>

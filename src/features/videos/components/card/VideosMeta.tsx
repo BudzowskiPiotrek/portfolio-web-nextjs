@@ -3,7 +3,7 @@ import type { VideoItem } from "../../types/videos.types";
 
 export function VideosMeta({ video }: { video: VideoItem }) {
   return (
-    <p className="flex flex-wrap items-center justify-start gap-x-2 gap-y-1 text-right text-xs font-medium uppercase tracking-[0.16em] text-zinc-500 dark:text-zinc-400">
+    <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-meta text-zinc-500 dark:text-zinc-400">
       <span className="inline-flex items-center gap-1.5">
         <svg
           aria-hidden="true"

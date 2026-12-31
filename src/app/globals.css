@@ -1,3 +1,72 @@
 @import "tailwindcss";
 
 @variant dark (&:where(.dark, .dark *));
+
+/*
+ * Typography scale
+ * ---------------------------------------------------------------------------
+ * Semantic text tokens shared by every page. Each token bundles font-size,
+ * line-height, letter-spacing and font-weight so hierarchy stays consistent.
+ *
+ * display  → page / hero title          (36–48px, tight tracking)
+ * heading  → section title              (24–30px, tight tracking)
+ * title    → card or item title         (18px)
+ * subtitle → role / highlighted subtitle (14px, uppercase)
+ * lead     → hero or intro copy         (16px, relaxed leading)
+ * body     → card and supporting copy   (14px, relaxed leading)
+ * meta     → dates, places, links       (13px)
+ * eyebrow  → overline labels            (12px, uppercase, wide tracking)
+ * chip     → badges and skill tags      (12px)
+ */
+@theme {
+  --text-display: clamp(2.25rem, 1.25rem + 3vw, 3rem);
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 600;
+
+  --text-heading: clamp(1.5rem, 1.1rem + 1.4vw, 1.875rem);
+  --text-heading--line-height: 1.2;
+  --text-heading--letter-spacing: -0.02em;
+  --text-heading--font-weight: 600;
+
+  --text-title: 1.125rem;
+  --text-title--line-height: 1.35;
+  --text-title--letter-spacing: -0.01em;
+  --text-title--font-weight: 600;
+
+  --text-subtitle: 0.875rem;
+  --text-subtitle--line-height: 1.5;
+  --text-subtitle--letter-spacing: 0.12em;
+  --text-subtitle--font-weight: 500;
+
+  --text-lead: 1rem;
+  --text-lead--line-height: 1.7;
+  --text-lead--letter-spacing: 0em;
+  --text-lead--font-weight: 400;
+
+  --text-body: 0.875rem;
+  --text-body--line-height: 1.65;
+  --text-body--letter-spacing: 0em;
+  --text-body--font-weight: 400;
+
+  --text-meta: 0.8125rem;
+  --text-meta--line-height: 1.5;
+  --text-meta--letter-spacing: 0.005em;
+  --text-meta--font-weight: 400;
+
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1.4;
+  --text-eyebrow--letter-spacing: 0.16em;
+  --text-eyebrow--font-weight: 600;
+
+  --text-chip: 0.75rem;
+  --text-chip--line-height: 1.25;
+  --text-chip--letter-spacing: 0.01em;
+  --text-chip--font-weight: 500;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-50;
+  }
+}

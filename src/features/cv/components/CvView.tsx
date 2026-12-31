@@ -28,8 +28,14 @@ export function CvView() {
           {content.experience.length > 0 && (
             <section
               aria-labelledby="cv-experience-title"
-              className="flex flex-col gap-4"
+              className="flex flex-col gap-6"
             >
+              <h2
+                id="cv-experience-title"
+                className="text-heading text-balance text-zinc-900 dark:text-zinc-50"
+              >
+                Experiencia
+              </h2>
               <div className="flex flex-col gap-4">
                 {content.experience.map((experience) => (
                   <CvExperienceCard

@@ -16,7 +16,7 @@ export function LoadingState({
       <div className="h-16 w-16 animate-spin rounded-full border-[6px] border-zinc-300 border-t-zinc-900 dark:border-zinc-700 dark:border-t-zinc-50" />
 
       {message && (
-        <p className="text-lg font-medium text-zinc-600 dark:text-zinc-400">
+        <p className="text-lead font-medium text-zinc-600 dark:text-zinc-400">
           {message}
         </p>
       )}

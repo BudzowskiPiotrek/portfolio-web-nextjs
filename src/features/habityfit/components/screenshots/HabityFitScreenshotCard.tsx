@@ -16,10 +16,10 @@ export function HabityFitScreenshotCard({
         />
       </div>
       <div className="flex flex-col gap-1.5">
-        <h2 className="text-lg font-semibold text-zinc-900 dark:text-zinc-50">
+        <h2 className="text-title text-balance text-zinc-900 dark:text-zinc-50">
           {screenshot.title}
         </h2>
-        <p className="text-justify text-sm leading-6 text-zinc-600 dark:text-zinc-400">
+        <p className="text-pretty text-body text-zinc-600 dark:text-zinc-400">
           {screenshot.description}
         </p>
       </div>
