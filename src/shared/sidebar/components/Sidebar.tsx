@@ -40,7 +40,7 @@ export function Sidebar({ items }: { items: SidebarItem[] }) {
         aria-label="Abrir menú"
         aria-expanded={open}
         aria-controls="app-sidebar"
-        className="fixed left-3 top-3 z-50 inline-flex h-11 w-11 items-center justify-center rounded-lg border border-zinc-300 bg-white/90 text-xl text-zinc-700 shadow-sm backdrop-blur transition hover:bg-zinc-100 md:hidden dark:border-zinc-700 dark:bg-zinc-900/90 dark:text-zinc-200 dark:hover:bg-zinc-800"
+        className="fixed left-3 top-3 z-50 inline-flex h-11 w-11 items-center justify-center rounded-lg border border-zinc-300 bg-white text-xl text-zinc-700 shadow-sm transition hover:bg-zinc-100 md:hidden dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800"
       >
         ☰
       </button>
@@ -55,7 +55,7 @@ export function Sidebar({ items }: { items: SidebarItem[] }) {
 
       <aside
         id="app-sidebar"
-        className={`fixed inset-y-0 left-0 z-50 flex w-64 max-w-[80vw] flex-col border-r border-zinc-300 bg-white p-3 transition-transform duration-200 ease-in-out md:sticky md:top-0 md:h-screen md:w-1/6 md:min-w-40 md:shrink-0 md:translate-x-0 md:bg-transparent dark:border-zinc-800 dark:bg-zinc-900 dark:md:bg-transparent ${
+        className={`fixed inset-y-0 left-0 z-50 flex w-64 max-w-[80vw] flex-col border-r border-zinc-300 bg-white p-3 transition-transform duration-200 ease-in-out md:sticky md:top-0 md:h-screen md:w-1/6 md:min-w-40 md:shrink-0 md:translate-x-0 dark:border-zinc-800 dark:bg-zinc-900 ${
           open ? "translate-x-0" : "-translate-x-full"
         }`}
       >

@@ -16,6 +16,8 @@ export interface HabityFitScreenshot {
   title: string;
   description: string;
   imageUrl: string;
+  width: number;
+  height: number;
 }
 
 export interface HabityFitSolution {

@@ -26,7 +26,7 @@ export function HabityFitHero({ hero }: { hero: HabityFitHeroContent }) {
             {hero.badges.map((badge) => (
               <li
                 key={badge}
-                className="rounded-full border border-zinc-200 bg-white/60 px-3 py-1 text-chip text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900/40 dark:text-zinc-400"
+                className="rounded-full border border-zinc-200 bg-white px-3 py-1 text-chip text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-400"
               >
                 {badge}
               </li>

@@ -11,7 +11,7 @@ export function CvHeroMeta({ profile }: { profile: CvProfile }) {
   ].filter((link): link is { label: string; href: string } => link !== null);
 
   return (
-    <aside className="flex w-full flex-col gap-5 rounded-2xl border border-zinc-200 bg-white/60 p-5 dark:border-zinc-800 dark:bg-zinc-900/40 lg:max-w-sm">
+    <aside className="flex w-full flex-col gap-5 rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900 lg:max-w-sm">
       <div className="flex flex-col gap-1">
         <span className="text-eyebrow uppercase text-zinc-500 dark:text-zinc-400">
           Ubicación
